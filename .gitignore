@@ -1,0 +1,19 @@
+# Environment
+.env
+.env.local
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# gws CLI artifacts
+download.html
+
+# Downloaded data files (contain live product data, not source code)
+execution/shopify_products.json
